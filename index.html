@@ -1,69 +1,12 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="沿海台风信息站HTML原型，所有台风、轨迹和预警数据仅为演示使用。">
-  <title>沿海台风信息站 · 演示版</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
-</head>
-<body>
-  <a class="skip" href="#main">跳转至主要内容</a>
-  <div class="demo-banner"><strong>演示模式</strong> 本页面所有数据仅为演示使用，不代表真实台风、实况或官方预警，请勿用于防灾决策。</div>
-  <header class="header wrap">
-    <a class="brand" href="#"><span class="brand-icon" aria-hidden="true">◉</span><span>沿海台风信息站<small>TYPHOON WATCH</small></span></a>
-    <nav aria-label="主导航"><a href="#overview">实况概览</a><a href="#track">路径示意</a><a href="#warnings">地区预警</a></nav>
-    <button id="large-text" aria-pressed="false">Aa 大字模式</button>
-  </header>
-  <main id="main" class="wrap">
-    <section class="intro">
-      <div><div class="eyebrow">守望海岸 · 从了解天气开始</div><h1>台风动态，一目了然。</h1><p>了解台风的位置与趋势，关注家乡的预警信息。</p></div>
-      <div class="region-picker"><label for="region">我的关注地区</label><div class="select-wrap"><select id="region"><option value="ningbo">浙江 · 宁波</option><option value="wenzhou">浙江 · 温州</option><option value="xiamen">福建 · 厦门</option><option value="shenzhen">广东 · 深圳</option><option value="other">其他地区 · 未接入演示</option></select></div><span>手动选择，无需提供定位</span></div>
-    </section>
-    <section id="warnings" class="warning-panel" aria-labelledby="warning-title">
-      <div class="warning-icon" aria-hidden="true">!</div>
-      <div class="warning-content" aria-live="polite"><div class="warning-heading"><h2 id="warning-title">宁波市 · 台风橙色预警（演示）</h2><span class="pill">虚构预警 · 演示</span></div><p id="warning-summary">演示场景：此信息不是气象部门发布的公告。</p><small id="warning-meta">来源：项目内置虚构样例</small></div>
-      <button id="warning-detail" aria-expanded="false" aria-controls="warning-extra">展开示例详情</button><div id="warning-extra" hidden></div>
-    </section>
-    <section id="overview" aria-labelledby="overview-title">
-      <div class="section-heading"><h2 id="overview-title">台风实况面板 <span class="subtle-tag">模拟数据</span></h2><span class="meta">样例时间：2026-08-18 14:00（北京时间）</span></div>
-      <div class="stats">
-        <article class="stat"><span class="stat-label">台风叫什么</span><h3>海岚 <span>HAILAN</span></h3><p><span class="category">台风级 · 演示</span></p><small>虚构编号 DEMO-01 · 非真实台风</small></article>
-        <article class="stat"><span class="stat-label">现在在哪里</span><h3>24.0°N <span>/ 126.0°E</span></h3><p>西北太平洋海面（示意）</p><small>位置仅用于演示路径布局</small></article>
-        <article class="stat"><span class="stat-label">正在往哪走</span><h3>西北方向 <span>NW</span></h3><p>移动速度 <strong>18</strong> 公里/小时</p><small>后续路径为模拟预报，存在不确定性</small></article>
-        <article class="stat"><span class="stat-label">中心附近最大风力</span><h3>12 <span>级</span></h3><p>最大风速 <strong>35</strong> 米/秒</p><small>中心风力不等于所在地风力</small></article>
-      </div>
-    </section>
-    <div class="dashboard">
-      <section class="card map-card" id="track" aria-labelledby="track-title">
-        <div class="card-heading"><div><h2 id="track-title">台风路径示意图</h2><p>虚构轨迹 · 非地理地图 · 不可用于导航</p></div><label class="toggle"><input type="checkbox" id="forecast" checked>显示模拟预报</label></div>
-        <div class="map-surface">
-          <svg viewBox="0 0 840 470" role="img" aria-labelledby="map-title map-desc">
-            <title id="map-title">海岚台风演示路径</title><desc id="map-desc">抽象海岸背景，实线为模拟历史轨迹，虚线为模拟预报。使用下方节点按钮查看文字信息。</desc>
-            <defs><pattern id="grid" width="70" height="58" patternUnits="userSpaceOnUse"><path d="M70 0H0V58" fill="none" stroke="#c5dee9" stroke-width="1"/></pattern><radialGradient id="sea"><stop stop-color="#effaff"/><stop offset="1" stop-color="#dceef5"/></radialGradient></defs>
-            <rect width="840" height="470" fill="url(#sea)"/><rect width="840" height="470" fill="url(#grid)"/>
-            <path d="M0 0H355L350 35 315 58 338 94 310 123 323 152 286 174 299 205 257 225 246 265 208 282 184 320 144 340 111 379 63 389 0 425Z" fill="#e8eee7" stroke="#a4beb4" stroke-width="2"/>
-            <path d="M372 278Q385 244 399 239Q411 256 400 295Q389 327 380 321Z" fill="#e8eee7" stroke="#a4beb4" stroke-width="2"/>
-            <text x="72" y="117" class="land-label">沿 海 陆 地</text><text x="75" y="143" class="svg-small">抽象示意，不对应行政边界</text><text x="407" y="320" class="svg-small">岛屿示意</text><text x="595" y="121" class="sea-label">西 北 太 平 洋</text><text x="25" y="446" class="svg-small">示意背景不按比例绘制</text>
-            <path d="M710 396Q666 367 622 337T535 285" stroke="#168f94" stroke-width="4" fill="none"/>
-            <g id="forecast-path"><path d="M535 285Q485 242 444 208T367 150" fill="none" stroke="#c17c22" stroke-width="3" stroke-dasharray="8 8"/><circle cx="444" cy="208" r="7" fill="#fff8e9" stroke="#b06c18" stroke-width="3"/><circle cx="367" cy="150" r="7" fill="#fff8e9" stroke="#b06c18" stroke-width="3"/><text x="452" y="192" class="svg-small">+12小时</text><text x="374" y="128" class="svg-small">+24小时</text></g>
-            <circle cx="710" cy="396" r="6" fill="#fff" stroke="#168f94" stroke-width="3"/><circle cx="622" cy="337" r="6" fill="#fff" stroke="#168f94" stroke-width="3"/><circle cx="535" cy="285" r="25" fill="#137f8930"/><circle cx="535" cy="285" r="12" fill="#fff" stroke="#087a83" stroke-width="5"/><circle cx="535" cy="285" r="4" fill="#087a83"/>
-            <g transform="translate(557 283)"><rect width="174" height="59" rx="8" fill="white" stroke="#bad4df"/><text x="13" y="24" class="svg-strong">海岚 · 当前模拟位置</text><text x="13" y="45" class="svg-small">18日14时 / 12级</text></g><text x="788" y="40" class="svg-strong">N ↑</text>
-          </svg>
-          <span class="map-watermark">DEMO / 演示数据</span>
-        </div>
-        <div class="map-legend"><span><i class="line"></i>模拟历史轨迹</span><span><i class="line dashed"></i>模拟预报路径</span><span>预报起报：08-18 14:00</span></div>
-        <div class="track-details"><p class="small-label">选择路径节点，查看样例信息</p><div id="track-buttons" class="track-buttons" aria-label="路径时间节点"></div><p id="point-detail" aria-live="polite"></p></div>
-      </section>
-      <aside class="side-stack">
-        <section class="card advice"><div class="small-label">居民提示</div><h2>关注预警，也关注身边。</h2><p>演示页面不能反映您所在地的真实天气。出行与防灾安排请查看当地最新官方通知。</p><ul><li>通过当地气象部门核实有效预警。</li><li>中心位置和风力不能代表本地影响。</li><li>预报路径存在不确定性，请持续关注更新。</li></ul><a href="https://typhoon.nmc.cn/web.html" target="_blank" rel="noopener noreferrer">查看中央气象台台风网</a><small>外部官方入口，与本站演示数据无关</small></section>
-        <section class="card levels"><h2>认识预警颜色</h2><p>以下为等级展示示例，非正在生效的预警。</p><div class="level-row"><span class="level blue">蓝色</span><span class="level yellow">黄色</span><span class="level orange">橙色</span><span class="level red">红色</span></div><small>实际等级、适用范围和防御要求以当地官方公告为准；部分地区另有扩展等级。</small></section>
-      </aside>
-    </div>
-    <section class="source-note"><span class="source-icon" aria-hidden="true">i</span><div><h2>关于本次演示</h2><p>数据来源：项目内置虚构样例。所有台风名称、编号、时间、位置、风力、路径和地区预警仅用于界面演示；未连接任何实时气象接口。切换地区仅切换演示场景，不查询当地天气。</p></div><span class="pill">未接入实时数据</span></section>
-    <noscript><p class="demo-banner">JavaScript未启用：地区切换、节点详情和大字模式不可用。所有可见数据仍仅为演示使用。</p></noscript>
-  </main>
-  <footer class="wrap"><span>◉ 沿海台风信息站</span><span>让天气信息更易懂，让每一次准备更从容。</span><span>HTML 原型 · 演示版</span></footer>
-</body>
-</html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="浙江省台风路径数据定时快照：台风位置、移动方向、中心风力和路径记录。"><title>沿海台风信息站 · 浙江台风路径</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body><a class="skip" href="#main">跳转至主要内容</a>
+<div class="demo-banner"><strong>定时数据快照</strong> 来源：浙江省台风路径实时发布系统 · 计划每15分钟抓取，可能延迟。防灾行动以当地官方通知为准。</div>
+<header class="header wrap"><a class="brand" href="#"><span class="brand-icon" aria-hidden="true">◉</span><span>沿海台风信息站<small>TYPHOON WATCH</small></span></a><nav aria-label="主导航"><a href="#overview">台风概览</a><a href="#track">路径示意</a><a href="#warnings">地区预警</a></nav><button id="large-text" aria-pressed="false">Aa 大字模式</button></header>
+<main id="main" class="wrap"><section class="intro"><div><div class="eyebrow">守望海岸 · 从了解天气开始</div><h1>台风动态，一目了然。</h1><p>查看浙江台风路径系统发布的实况与历史记录。</p></div><div class="region-picker"><label for="region">我的关注地区</label><div class="select-wrap"><select id="region"><option>浙江 · 宁波</option><option>浙江 · 温州</option><option>浙江 · 台州</option><option>浙江 · 舟山</option><option>其他地区</option></select></div><span>地区预警尚未接入，切换不查询天气</span></div></section>
+<section class="source-note" aria-live="polite"><div><h2 id="data-status">正在加载真实数据快照…</h2><p id="sync-time">尚未确认数据同步状态。</p></div></section>
+<section id="warnings" class="warning-panel" aria-labelledby="warning-title"><div class="warning-icon" aria-hidden="true">!</div><div class="warning-content" aria-live="polite"><div class="warning-heading"><h2 id="warning-title">官方地区预警尚未接入</h2><span class="pill">预警不可用</span></div><p id="warning-summary">未接入不表示没有预警或没有风险。</p><small id="warning-meta">请核实当地官方信息。</small></div><button id="warning-detail" aria-expanded="false" aria-controls="warning-extra">查看预警接入说明</button><div id="warning-extra" hidden></div></section>
+<section id="overview" aria-labelledby="overview-title"><div class="section-heading"><h2 id="overview-title">台风信息</h2><span class="meta" id="observation-time">暂无业务时间</span></div><div class="section-heading"><label for="typhoon-select">选择台风 <select id="typhoon-select"><option>正在加载…</option></select></label><p id="record-status" role="status">尚未确认是否有活动台风。</p></div><div class="stats"><article class="stat"><span class="stat-label">台风叫什么</span><h3>—</h3><p>等待数据</p><small>名称与编号按源站展示</small></article><article class="stat"><span class="stat-label">中心在哪里</span><h3>—</h3><p>等待数据</p><small>经纬度来自实况记录</small></article><article class="stat"><span class="stat-label">往哪走</span><h3>—</h3><p>等待数据</p><small>移动方向与速度按来源提供</small></article><article class="stat"><span class="stat-label">中心附近最大风力</span><h3>—</h3><p>等待数据</p><small>中心风力不等于所在地风力</small></article></div></section>
+<div class="dashboard"><section class="card map-card" id="track" aria-labelledby="track-title"><div class="card-heading"><div><h2 id="track-title">台风经纬度路径图</h2><p id="track-caption">真实坐标轨迹 · 非地理地图 · 不可用于导航</p></div><label class="toggle"><input type="checkbox" id="forecast" checked>显示预报</label></div><div class="map-surface"><svg id="track-svg" viewBox="0 0 840 470" role="img" aria-label="台风经纬度路径图"><text x="65" y="220" class="svg-small">等待路径数据</text></svg><span class="map-watermark">经纬度示意 / 非导航地图</span></div><div class="map-legend"><span><i class="line"></i>实况 / 历史轨迹</span><span><i class="line dashed"></i>预报路径（非确定路线）</span><span id="forecast-time">尚无预报</span></div><div class="track-details"><p class="small-label">选择时间节点，查看来源记录</p><div id="track-buttons" class="track-buttons" aria-label="路径时间节点"></div><p id="point-detail" aria-live="polite">暂无节点数据</p></div></section>
+<aside class="side-stack"><section class="card advice"><div class="small-label">居民提示</div><h2>关注预警，也关注身边。</h2><p>本站提供定时抓取快照，不代替官方实时信息。出行与防灾安排请查看当地最新通知。</p><ul><li>通过当地气象部门核实有效预警。</li><li>中心位置和风力不能代表本地影响。</li><li>历史记录与预报路径不代表当前天气。</li></ul><a href="https://typhoon.slt.zj.gov.cn/" target="_blank" rel="noopener noreferrer">查看浙江省台风路径系统</a><small>来源：浙江省水利厅 · 浙江省水利信息管理中心</small></section><section class="card levels"><h2>认识预警颜色</h2><p>以下仅为颜色图例，不表示任何地区正在生效的预警。</p><div class="level-row"><span class="level blue">蓝色</span><span class="level yellow">黄色</span><span class="level orange">橙色</span><span class="level red">红色</span></div><small>实际等级、范围及防御要求以当地公告为准；部分地区另有扩展等级。</small></section></aside></div>
+<section class="source-note"><span class="source-icon" aria-hidden="true">i</span><div><h2>数据来源与时效说明</h2><p>来源：<a href="https://typhoon.slt.zj.gov.cn/" target="_blank" rel="noopener noreferrer">浙江省台风路径实时发布系统</a>的公开数据接口。GitHub Actions 计划每15分钟抓取，页面每5分钟检查快照。抓取时间不等于气象观测时间；超过45分钟未成功抓取将标注同步异常。无活动台风时可查看最近一条历史记录，并明确标注为历史；源站活动标记不表示当地风险。地区官方预警尚未接入。</p></div></section><noscript><p class="demo-banner">请启用 JavaScript 以加载真实快照。当前页面无法确认天气，请访问官方来源。</p></noscript></main><footer class="wrap"><span>◉ 沿海台风信息站</span><span>让天气信息更易懂，让每一次准备更从容。</span><span>浙江路径数据 · 定时快照</span></footer></body></html>

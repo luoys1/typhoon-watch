@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "source": "https://typhoon.slt.zj.gov.cn/",
+  "status": "ok",
+  "fetchedAt": "2026-11-29T00:20:40.414634+08:00",
+  "attemptedAt": "2026-11-29T00:20:40.414634+08:00",
+  "activeCount": 0,
+  "typhoons": [
+    {
+      "id": "202632",
+      "name": "查帕卡",
+      "enname": "CEMPAKA",
+      "active": false,
+      "points": [
+        {
+          "time": "2026-11-07T14:00:00+08:00",
+          "lat": 19.7,
+          "lon": 143.2,
+          "power": 8.0,
+          "speed": 20.0,
+          "pressure": 995.0,
+          "moveSpeed": 27.0,
+          "direction": "西北西",
+          "strength": "热带风暴"
+        },
+        {
+          "time": "2026-11-07T17:00:00+08:00",
+          "lat": 20.0,
+          "lon": 142.7,
+          "power": 9.0,
+          "speed": 23.0,
+          "pressure": 990.0,
+          "moveSpeed": 30.0,
+          "direction": "西北西",
+          "strength": "热带风暴"
+        },
+        {
+          "time": "2026-11-07T20:00:00+08:00",
+          "lat": 20.4,
+          "lon": 142.1,
+          "power": 9.0,
+          "speed": 23.0,
+          "pressure": 990.0,
+          "moveSpeed": 24.0,
+          "direction": "西北西",
+          "strength": "热带风暴"
+        },
+        {
+          "time": "2026-11-07T23:00:00+08:00",
+          "lat": 20.7,
+          "lon": 141.3,
+          "power": 10.0,
+          "speed": 25.0,
+          "pressure": 985.0,
+          "moveSpeed": 25.0,
+          "direction": "西北西",
+          "strength": "强热带风暴"
+        },
+        {
+          "time": "2026-11-08T02:00:00+08:00",
+          "lat": 21.1,
+          "lon": 140.1,
+          "power": 10.0,
+          "speed": 25.0,
+          "pressure": 985.0,
+          "moveSpeed": 21.0,
+          "direction": "西北西",
+          "strength": "强热带风暴"
+        },
+        {
+          "time": "2026-11-08T05:00:00+08:00",
+          "lat": 21.4,
+          "lon": 139.3,
+          "power": 10.0,
+          "speed": 25.0,
+          "pressure": 985.0,
+          "moveSpeed": 22.0,
+          "direction": "西北西",
+          "strength": "强热带风暴"
+        },
+        {
+          "time": "2026-11-08T08:00:00+08:00",
+          "lat": 21.5,
+          "lon": 138.6,
+          "power": 10.0,
+          "speed": 28.0,
+          "pressure": 982.0,
+          "moveSpeed": 24.0,
+          "direction": "西北西",
+          "strength": "强热带风暴"
+        },
+        {
+          "time": "2026-11-08T11:00:00+08:00",
+          "lat": 21.7,
+          "lon": 138.1,
+          "power": 10.0,
+          "speed": 28.0,
+          "pressure": 982.0,
+          "moveSpeed": 23.0,
+          "direction": "西北西",
+          "strength": "强热带风暴"
+        },
+        {
+          "time": "2026-11-08T14:00:00+08:00",
+          "lat": 22.0,
+          "lon": 137.5,
+          "power": 10.0,
+          "speed": 28.0,
+          "pressure": 982.0,
+          "moveSpeed": 22.0,
+          "direction": "西北西",
+          "strength": "强热带风暴"
+        },
+        {
+          "time": "2026-11-08T17:00:00+08:00",
+          "lat": 22.1,
+          "lon": 136.8,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 18.0,
+          "direction": "西北西",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-08T20:00:00+08:00",
+          "lat": 22.4,
+          "lon": 136.4,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 16.0,
+          "direction": "北西",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-08T23:00:00+08:00",
+          "lat": 22.7,
+          "lon": 136.1,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 14.0,
+          "direction": "北西",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-09T02:00:00+08:00",
+          "lat": 22.8,
+          "lon": 135.7,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 12.0,
+          "direction": "北西",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-09T05:00:00+08:00",
+          "lat": 23.3,
+          "lon": 135.5,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 6.0,
+          "direction": "北北西",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-09T08:00:00+08:00",
+          "lat": 23.7,
+          "lon": 135.2,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 0.0,
+          "direction": "0",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-09T11:00:00+08:00",
+          "lat": 23.9,
+          "lon": 134.8,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 12.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-09T14:00:00+08:00",
+          "lat": 24.0,
+          "lon": 134.9,
+          "power": 12.0,
+          "speed": 35.0,
+          "pressure": 970.0,
+          "moveSpeed": 14.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-09T17:00:00+08:00",
+          "lat": 24.1,
+          "lon": 135.1,
+          "power": 13.0,
+          "speed": 38.0,
+          "pressure": 965.0,
+          "moveSpeed": 19.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-09T20:00:00+08:00",
+          "lat": 24.3,
+          "lon": 135.3,
+          "power": 13.0,
+          "speed": 40.0,
+          "pressure": 960.0,
+          "moveSpeed": 23.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-09T23:00:00+08:00",
+          "lat": 24.5,
+          "lon": 135.8,
+          "power": 13.0,
+          "speed": 40.0,
+          "pressure": 960.0,
+          "moveSpeed": 28.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-10T02:00:00+08:00",
+          "lat": 24.7,
+          "lon": 136.4,
+          "power": 14.0,
+          "speed": 42.0,
+          "pressure": 955.0,
+          "moveSpeed": 32.0,
+          "direction": "东北东",
+          "strength": "强台风"
+        },
+        {
+          "time": "2026-11-10T05:00:00+08:00",
+          "lat": 24.8,
+          "lon": 137.1,
+          "power": 14.0,
+          "speed": 42.0,
+          "pressure": 955.0,
+          "moveSpeed": 35.0,
+          "direction": "东北东",
+          "strength": "强台风"
+        },
+        {
+          "time": "2026-11-10T08:00:00+08:00",
+          "lat": 25.0,
+          "lon": 138.0,
+          "power": 14.0,
+          "speed": 45.0,
+          "pressure": 950.0,
+          "moveSpeed": 36.0,
+          "direction": "东北东",
+          "strength": "强台风"
+        },
+        {
+          "time": "2026-11-10T11:00:00+08:00",
+          "lat": 25.2,
+          "lon": 138.7,
+          "power": 14.0,
+          "speed": 45.0,
+          "pressure": 950.0,
+          "moveSpeed": 36.0,
+          "direction": "东北东",
+          "strength": "强台风"
+        },
+        {
+          "time": "2026-11-10T14:00:00+08:00",
+          "lat": 25.4,
+          "lon": 139.7,
+          "power": 14.0,
+          "speed": 42.0,
+          "pressure": 955.0,
+          "moveSpeed": 39.0,
+          "direction": "东北东",
+          "strength": "强台风"
+        },
+        {
+          "time": "2026-11-10T17:00:00+08:00",
+          "lat": 25.6,
+          "lon": 140.5,
+          "power": 13.0,
+          "speed": 38.0,
+          "pressure": 965.0,
+          "moveSpeed": 42.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-10T20:00:00+08:00",
+          "lat": 26.0,
+          "lon": 141.8,
+          "power": 13.0,
+          "speed": 38.0,
+          "pressure": 965.0,
+          "moveSpeed": 42.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-10T23:00:00+08:00",
+          "lat": 26.4,
+          "lon": 143.0,
+          "power": 12.0,
+          "speed": 35.0,
+          "pressure": 970.0,
+          "moveSpeed": 43.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-11T02:00:00+08:00",
+          "lat": 26.9,
+          "lon": 144.5,
+          "power": 12.0,
+          "speed": 35.0,
+          "pressure": 970.0,
+          "moveSpeed": 46.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-11T05:00:00+08:00",
+          "lat": 27.5,
+          "lon": 146.3,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 44.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-11T08:00:00+08:00",
+          "lat": 28.0,
+          "lon": 147.5,
+          "power": 12.0,
+          "speed": 35.0,
+          "pressure": 970.0,
+          "moveSpeed": 45.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-11T11:00:00+08:00",
+          "lat": 28.2,
+          "lon": 148.2,
+          "power": 12.0,
+          "speed": 35.0,
+          "pressure": 970.0,
+          "moveSpeed": 54.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-11T14:00:00+08:00",
+          "lat": 28.7,
+          "lon": 149.9,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 45.0,
+          "direction": "东北东",
+          "strength": "台风"
+        },
+        {
+          "time": "2026-11-11T17:00:00+08:00",
+          "lat": 29.2,
+          "lon": 151.4,
+          "power": 12.0,
+          "speed": 33.0,
+          "pressure": 975.0,
+          "moveSpeed": 66.0,
+          "direction": "东北东",
+          "strength": "台风"
+        }
+      ],
+      "forecast": {
+        "agency": "中国",
+        "issuedAt": "2026-11-11T17:00:00+08:00",
+        "points": [
+          {
+            "time": "2026-11-12T05:00:00+08:00",
+            "lat": 32.0,
+            "lon": 158.9,
+            "power": 10.0,
+            "speed": 28.0,
+            "pressure": 982.0,
+            "moveSpeed": null,
+            "direction": null,
+            "strength": "强热带风暴"
+          }
+        ]
+      }
+    }
+  ]
+}
