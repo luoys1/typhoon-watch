@@ -19,7 +19,7 @@
 
 抓取脚本验证 TLS、字段与范围，每个接口超时25秒，失败最多重试3次。仅在无活动台风时补取当年一条最近历史详情。通过 Actions cache 保留上次快照；故障保留原成功时间，设置 error 状态，仍部署带异常提示的页面。缓存不可用且抓取失败时展示“不可用”，不填演示值。成功快照超过45分钟也会被页面标为过期。
 
-工作流只上传 HTML、CSS、JavaScript 与 JSON 到 Pages，不上传文档、脚本或 Git 元数据，不需要额外密钥。`GITHUB_TOKEN` 仅有 contents:read、pages:write 和 id-token:write 权限；不自动提交抓取结果，避免频繁产生 Git 提交。
+工作流只上传 HTML、CSS、JavaScript 与 JSON 到 Pages，不上传文档、脚本或 Git 元数据，不需要额外密钥。`GITHUB_TOKEN` 仅有 contents:read、actions:read（部署任务）、pages:write 和 id-token:write 权限；不自动提交抓取结果，避免频繁产生 Git 提交。
 
 首次部署需在仓库 Settings → Pages 选择 GitHub Actions（本项目已配置）。Actions → Fetch typhoons and deploy Pages → Run workflow 可手动更新。网页每5分钟检查最新快照。
 
